@@ -4,6 +4,10 @@ Signr is a website for learning British Sign Language with one friend. Lessons o
 open when you have both finished the one before. This guide takes about ten minutes
 and needs no coding.
 
+> **Already done for you:** the Supabase project ("signr", London) is created, the database
+> setup has been run, and `config.js` already holds the connection details.
+> **Skip steps 1 and 3.** You only need steps 2, 4 and 5.
+
 ## What is in this folder
 
 | File | What it does |
